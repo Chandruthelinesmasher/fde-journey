@@ -6,12 +6,12 @@ I build and run cloud infrastructure. Here I'm adding the AI side: writing Pytho
 
 | Topic | Focus | Status |
 |---|---|---|
-| Python for applications | FastAPI, SQL, testing | In progress |
+| Python for applications | FastAPI, SQL, testing: [Incident API](incident-api) | In progress |
 | LLM applications | RAG, tool calling, agents, MCP | Next |
 | Running AI reliably | Evals, guardrails, observability | Planned |
 | End-to-end project | A client-style proof of concept, from problem to deployment | Planned |
 
-Code for each topic will be added here as I build it. Notes are in the [learning log](LOG.md).
+More projects will be added here as I build them. Notes are in the [learning log](LOG.md).
 
 ## The DevOps work behind this
 
